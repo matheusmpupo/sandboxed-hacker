@@ -7,7 +7,7 @@ Ubuntu 26.04 Dockerfile to run Claude in a sandboxed environment for bug bounty 
 Docker was tested within WSL2 Ubuntu 24.04.4 LTS on Windows 11 Pro 25H2, any other setup is at your own risk (or even this one).
 
 - [Installation](#installation)
-- [WSL2 Mirrored Network](#WSL2%20Mirrored%20Network)
+- [WSL2 Mirrored Network](#wsl2-mirrored-network)
 
 ## Installation
 
