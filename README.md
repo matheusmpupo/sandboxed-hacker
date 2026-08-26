@@ -58,7 +58,7 @@ Start the hackbot shell:
 docker start -ai hackbot
 ```
 
-Withint hackbot docker, run Claude with no regrets in home folder:
+Within hackbot docker, run Claude with no regrets in home folder:
 ```bash
 claude --dangerously-skip-permissions
 ```
